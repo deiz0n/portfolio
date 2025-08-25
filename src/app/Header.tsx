@@ -54,9 +54,9 @@ export default function Header() {
             <ChevronLeft strokeWidth={1.4} />
           </div>
           <div className="flex flex-col max-sm:items-center">
-            Luke Berry
+            Carlos Eduardo Silva
             <span className="text-zinc-500 dark:text-zinc-400">
-              Software Engineer
+              Desenvolvedor Full-Stack
             </span>
           </div>
         </Link>
@@ -84,7 +84,7 @@ export default function Header() {
             aria-label="View projects"
             aria-current={path === "/projects" ? "page" : undefined}
           >
-            /projects
+            /projetos
             <Triangle
               aria-hidden="true"
               className="absolute left-1/2 mt-1 hidden size-2 fill-sky-500 text-zinc-800 group-aria-[current=page]:block dark:fill-sky-600 dark:text-transparent"
@@ -96,7 +96,7 @@ export default function Header() {
             aria-label="View articles"
             aria-current={path.startsWith("/articles") ? "page" : undefined}
           >
-            /articles
+            /artigos
             <Triangle
               aria-hidden="true"
               className="absolute left-1/2 mt-1 hidden size-2 fill-sky-500 text-zinc-800 group-aria-[current=page]:block dark:fill-sky-600 dark:text-transparent"
@@ -108,7 +108,7 @@ export default function Header() {
             aria-label="View about page"
             aria-current={path === "/about" ? "page" : undefined}
           >
-            /about
+            /sobre
             <Triangle
               aria-hidden="true"
               className="absolute left-1/2 mt-1 hidden size-2 fill-sky-500 text-zinc-800 group-aria-[current=page]:block dark:fill-sky-600 dark:text-transparent"
